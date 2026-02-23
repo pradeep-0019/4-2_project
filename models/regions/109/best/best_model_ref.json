@@ -1,0 +1,10 @@
+{
+  "type": "ensemble",
+  "ensemble": "ensemble_avg_region_109",
+  "threshold": 0.81,
+  "components": {
+    "rnn_model_path": "/teamspace/studios/this_studio/telecom-churn-case-study/models/regions/109/rnn/best_rnn.keras",
+    "lstm_model_path": "/teamspace/studios/this_studio/telecom-churn-case-study/models/regions/109/lstm/best_lstm.keras",
+    "gru_model_path": "/teamspace/studios/this_studio/telecom-churn-case-study/models/regions/109/gru/best_gru.keras"
+  }
+}

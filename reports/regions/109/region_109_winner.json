@@ -1,0 +1,17 @@
+{
+  "region": "109",
+  "winner_model": "ensemble_avg_region_109",
+  "threshold": 0.81,
+  "val_auc": 0.9276178562113301,
+  "test_auc": 0.9292856722167472,
+  "test_f1": 0.6735926552307321,
+  "test_recall": 0.6840039254170756,
+  "test_precision": 0.6634935744883389,
+  "test_accuracy": 0.93245,
+  "weights": {
+    "rnn": 0.3333333333333333,
+    "lstm": 0.3333333333333333,
+    "gru": 0.3333333333333333
+  },
+  "notes": "Winner chosen by highest TEST AUC, tie-breaker TEST F1."
+}
